@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reshma Panthagani — Software Engineer Portfolio</title>
+  <meta
+    name="description"
+    content="Colorful creative portfolio of Reshma Panthagani, a final-year B.Tech CSE Software Engineer at Mahatma Gandhi University (MGU), Nalgonda."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Decorative floating background shapes -->
+  <div class="bg-decor" aria-hidden="true">
+    <span class="blob blob-coral"></span>
+    <span class="blob blob-violet"></span>
+    <span class="blob blob-mint"></span>
+    <span class="blob blob-amber"></span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#top" class="brand" aria-label="Reshma Panthagani Home">
+        <span class="brand-badge">RP</span>
+        <span class="brand-text">Reshma<span class="brand-dot">.</span></span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#contact" class="btn btn-sm btn-coral">Let's Talk</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container" aria-label="Introduction">
+      <div class="hero-content reveal">
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          Final Year B.Tech CSE • MGU Nalgonda
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Reshma</span><br />
+          <span class="title-outline">Panthagani</span>
+          <span class="sparkle" aria-hidden="true">✦</span>
+        </h1>
+
+        <p class="hero-role">
+          Software Engineer <span class="role-sep">×</span> Creative Builder
+        </p>
+
+        <p class="hero-desc">
+          I love turning curious ideas into colorful, interactive web experiences
+          and AI-powered tools. Building with Python, HTML, CSS, and JavaScript.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            Explore My Work
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="https://github.com/reshmapanthagani" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55v-1.93c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .3.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+            </svg>
+            GitHub
+          </a>
+        </div>
+
+        <div class="hero-quick-meta">
+          <a href="mailto:panthagnireshma@gmail.com" class="meta-chip">
+            <span class="meta-dot dot-amber"></span>
+            panthagnireshma@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal reveal-delay">
+        <div class="portrait-stage">
+          <div class="portrait-layer layer-mint" aria-hidden="true"></div>
+          <div class="portrait-layer layer-amber" aria-hidden="true"></div>
+          <div class="portrait-frame">
+            <img
+              src="assets/profile.png"
+              alt="Portrait of Reshma Panthagani"
+              class="portrait-img"
+            />
+          </div>
+
+          <div class="sticker sticker-python" aria-hidden="true">
+            <span class="sticker-icon">🐍</span> Python
+          </div>
+          <div class="sticker sticker-ai" aria-hidden="true">
+            <span class="sticker-icon">✨</span> AI Builder
+          </div>
+          <div class="sticker sticker-cert" aria-hidden="true">
+            <span class="sticker-icon">🏅</span> Code Unnati
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Colorful Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Software Engineer</span><span class="sep">✦</span>
+        <span>Python</span><span class="sep">✦</span>
+        <span>HTML &amp; CSS</span><span class="sep">✦</span>
+        <span>JavaScript</span><span class="sep">✦</span>
+        <span>AI Image Generator</span><span class="sep">✦</span>
+        <span>MGU Nalgonda</span><span class="sep">✦</span>
+        <span>Code Unnati Certified</span><span class="sep">✦</span>
+        <span>Software Engineer</span><span class="sep">✦</span>
+        <span>Python</span><span class="sep">✦</span>
+        <span>HTML &amp; CSS</span><span class="sep">✦</span>
+        <span>JavaScript</span><span class="sep">✦</span>
+        <span>AI Image Generator</span><span class="sep">✦</span>
+        <span>MGU Nalgonda</span><span class="sep">✦</span>
+        <span>Code Unnati Certified</span><span class="sep">✦</span>
+      </div>
+    </div>
+
+    <!-- About & Education -->
+    <section class="section container" id="about">
+      <div class="section-head reveal">
+        <span class="eyebrow eyebrow-violet">Get to know me</span>
+        <h2 class="section-title">About &amp; <span class="underline-amber">Education</span></h2>
+      </div>
+
+      <div class="bento-grid">
+        <article class="card card-about reveal">
+          <div class="card-tag tag-coral">Who I Am</div>
+          <h3>Curious coder with a creative spark</h3>
+          <p>
+            I'm a final-year <strong>B.Tech Computer Science &amp; Engineering</strong> student
+            at <strong>Mahatma Gandhi University (MGU), Nalgonda</strong>. I enjoy combining
+            clean logic with vibrant design to build approachable software—especially projects
+            that explore how AI and the web can work together.
+          </p>
+          <p>
+            Always learning, experimenting, and sharpening my foundations in Python and
+            frontend web development as I step into my career as a Software Engineer.
+          </p>
+        </article>
+
+        <article class="card card-edu reveal reveal-delay">
+          <div class="card-tag tag-mint">Education</div>
+          <div class="edu-icon" aria-hidden="true">🎓</div>
+          <h3>B.Tech in Computer Science &amp; Engineering</h3>
+          <p class="edu-school">Mahatma Gandhi University (MGU), Nalgonda</p>
+          <div class="edu-badge">Final Year Student</div>
+        </article>
+
+        <article class="card card-highlights reveal">
+          <div class="highlight-item">
+            <span class="hl-num hl-coral">04</span>
+            <span class="hl-label">Core Technologies<br />Python • Web Stack</span>
+          </div>
+          <div class="highlight-divider" aria-hidden="true"></div>
+          <div class="highlight-item">
+            <span class="hl-num hl-violet">AI</span>
+            <span class="hl-label">Featured Build<br />Image Generator</span>
+          </div>
+          <div class="highlight-divider" aria-hidden="true"></div>
+          <div class="highlight-item">
+            <span class="hl-num hl-amber">01</span>
+            <span class="hl-label">Certification<br />Code Unnati</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section container" id="skills">
+      <div class="section-head reveal">
+        <span class="eyebrow eyebrow-coral">What I work with</span>
+        <h2 class="section-title">My Creative <span class="underline-mint">Toolkit</span></h2>
+        <p class="section-subtitle">
+          The languages and web technologies I use to bring ideas from concept to screen.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card skill-python reveal">
+          <div class="skill-icon-wrap">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2c-3 0-4 1.2-4 3v2h5v1H6c-2.2 0-4 1.5-4 4s1.8 4 4 4h1v-2c0-2 1.5-3.5 3.5-3.5h5c1.7 0 3-1.3 3-3V5c0-1.8-1.5-3-4-3h-2.5Z"/>
+              <path d="M12 22c3 0 4-1.2 4-3v-2h-5v-1h7c2.2 0 4-1.5 4-4s-1.8-4-4-4h-1v2c0 2-1.5 3.5-3.5 3.5h-5c-1.7 0-3 1.3-3 3V19c0 1.8 1.5 3 4 3h2.5Z"/>
+            </svg>
+          </div>
+          <h3>Python</h3>
+          <p>Scripting, problem solving, backend logic, and powering AI-driven project workflows.</p>
+          <span class="skill-pill">Core Language</span>
+        </article>
+
+        <article class="skill-card skill-html reveal reveal-delay">
+          <div class="skill-icon-wrap">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+              <line x1="14" y1="4" x2="10" y2="20"></line>
+            </svg>
+          </div>
+          <h3>HTML</h3>
+          <p>Clean, semantic, accessible page structures that keep every web interface well organized.</p>
+          <span class="skill-pill">Web Structure</span>
+        </article>
+
+        <article class="skill-card skill-css reveal reveal-delay-2">
+          <div class="skill-icon-wrap">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle>
+              <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle>
+              <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle>
+              <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle>
+              <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6H16c3.3 0 6-2.7 6-6 0-5-4.5-8.6-10-8.6Z"/>
+            </svg>
+          </div>
+          <h3>CSS</h3>
+          <p>Responsive layouts, vibrant color systems, smooth animations, and expressive UI styling.</p>
+          <span class="skill-pill">Creative Styling</span>
+        </article>
+
+        <article class="skill-card skill-js reveal reveal-delay-3">
+          <div class="skill-icon-wrap">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+          </div>
+          <h3>JavaScript</h3>
+          <p>Dynamic interactivity, DOM manipulation, and responsive user flows right in the browser.</p>
+          <span class="skill-pill">Interactivity</span>
+        </article>
+      </div>
+
+      <div class="exploring-bar reveal">
+        <span class="exploring-label">Currently exploring →</span>
+        <div class="exploring-tags">
+          <span>Generative AI</span>
+          <span>Full-Stack Web</span>
+          <span>UI Motion</span>
+          <span>Data Structures</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Project -->
+    <section class="section container" id="projects">
+      <div class="section-head reveal">
+        <span class="eyebrow eyebrow-mint">Featured Work</span>
+        <h2 class="section-title">Things I've <span class="underline-coral">Built</span></h2>
+      </div>
+
+      <article class="project-showcase reveal">
+        <div class="project-info">
+          <div class="project-badges">
+            <span class="card-tag tag-violet">Featured Project</span>
+            <span class="card-tag tag-amber">AI + Web</span>
+          </div>
+          <h3 class="project-title">AI Image Generator</h3>
+          <p class="project-desc">
+            A creative AI-powered image generation project that transforms text prompts into
+            unique visual artwork. Designed to make exploring generative AI simple, playful,
+            and intuitive through a clean web interface.
+          </p>
+
+          <ul class="project-points">
+            <li>Prompt-driven image generation workflow built with Python &amp; web tech</li>
+            <li>Clean, colorful user interface for exploring creative visual concepts</li>
+            <li>Focused on turning complex AI capabilities into a friendly user experience</li>
+          </ul>
+
+          <div class="tech-tags">
+            <span>Python</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>AI</span>
+          </div>
+
+          <div class="project-actions">
+            <a
+              href="https://github.com/reshmapanthagani"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              View on GitHub
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Creative Art Preview -->
+        <div class="project-preview">
+          <div class="mock-window">
+            <div class="mock-topbar">
+              <div class="mock-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="mock-label">ai-image-preview</span>
+            </div>
+
+            <div class="art-canvas" id="artCanvas" data-theme="sunset" aria-live="polite">
+              <div class="art-sun"></div>
+              <div class="art-ring"></div>
+              <div class="art-wave wave-1"></div>
+              <div class="art-wave wave-2"></div>
+              <div class="art-stars" aria-hidden="true">✦ &nbsp; ✧ &nbsp; ✦</div>
+              <span class="art-caption" id="artCaption">"Vibrant sunset waves in digital art style"</span>
+            </div>
+
+            <div class="prompt-controls">
+              <p class="prompt-hint">Click a prompt to preview the interactive canvas:</p>
+              <div class="prompt-chips" role="group" aria-label="Preview prompt themes">
+                <button class="prompt-chip is-active" data-art="sunset" data-caption="Vibrant sunset waves in digital art style">
+                  🌅 Sunset Waves
+                </button>
+                <button class="prompt-chip" data-art="neon" data-caption="Electric neon cosmos with glowing rings">
+                  🌌 Neon Cosmos
+                </button>
+                <button class="prompt-chip" data-art="mint" data-caption="Playful tropical mint horizon &amp; clouds">
+                  🌿 Mint Dream
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <div class="more-projects reveal">
+        <div class="more-icon" aria-hidden="true">🚀</div>
+        <div>
+          <h4>More experiments coming soon on GitHub</h4>
+          <p>Follow my profile to see new projects, code snippets, and learning milestones.</p>
+        </div>
+        <a
+          href="https://github.com/reshmapanthagani"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-sm btn-outline"
+        >
+          @reshmapanthagani
+        </a>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section class="section container" id="certificates">
+      <div class="section-head reveal">
+        <span class="eyebrow eyebrow-amber">Recognition &amp; Learning</span>
+        <h2 class="section-title">Certifi<span class="underline-violet">cates</span></h2>
+      </div>
+
+      <article class="cert-card reveal">
+        <div class="cert-ribbon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="56" height="56" fill="none">
+            <circle cx="32" cy="24" r="18" fill="#FFB703" stroke="#1A1625" stroke-width="3"/>
+            <circle cx="32" cy="24" r="11" fill="#FFFBF5" stroke="#1A1625" stroke-width="2.5"/>
+            <path d="M27 24.5l3.5 3.5 7-7" stroke="#FF5E62" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22 39l-4 19 14-7 14 7-4-19" fill="#06D6A0" stroke="#1A1625" stroke-width="3" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="cert-body">
+          <span class="card-tag tag-amber">Certification</span>
+          <h3>Code Unnati Certificate</h3>
+          <p>
+            Earned certification through the <strong>Code Unnati</strong> program, strengthening
+            practical technology skills, digital readiness, and project-based learning.
+          </p>
+        </div>
+        <div class="cert-stamp" aria-hidden="true">
+          <span>CERTIFIED</span>
+          <strong>✦</strong>
+        </div>
+      </article>
+    </section>
+
+    <!-- Contact -->
+    <section class="section container" id="contact">
+      <div class="contact-card reveal">
+        <div class="contact-left">
+          <span class="eyebrow eyebrow-light">Say Hello</span>
+          <h2 class="contact-title">Let's build something colorful together!</h2>
+          <p class="contact-desc">
+            I'm open to software engineering internships, entry-level opportunities, and fun
+            project collaborations. Feel free to drop a message anytime.
+          </p>
+
+          <div class="contact-methods">
+            <div class="email-box">
+              <span class="email-text" id="emailAddress">panthagnireshma@gmail.com</span>
+              <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Copy email address">
+                Copy
+              </button>
+            </div>
+            <a
+              href="https://github.com/reshmapanthagani"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+            >
+              github.com/reshmapanthagani ↗
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="senderName">Your Name</label>
+            <input type="text" id="senderName" name="name" placeholder="e.g. Alex" required />
+          </div>
+          <div class="form-group">
+            <label for="senderEmail">Your Email</label>
+            <input type="email" id="senderEmail" name="email" placeholder="alex@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="senderMsg">Message</label>
+            <textarea id="senderMsg" name="message" rows="3" placeholder="Hi Reshma, I'd love to connect about..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-dark btn-full">
+            Open Email Draft
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+          <p class="form-note">Opens your email app with this message ready to send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-bar" aria-hidden="true"></div>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-badge">RP</span>
+        <span>Reshma Panthagani</span>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="https://github.com/reshmapanthagani" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <p class="footer-copy">© <span id="year">2026</span> Reshma Panthagani • Crafted with creativity &amp; code</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
